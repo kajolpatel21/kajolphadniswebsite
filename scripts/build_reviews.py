@@ -94,21 +94,21 @@ def update_schema(text, reviews):
 
 
 def update_rating_line(text, reviews):
-    """Keep the hero's "5.0 from 4 buyer reviews" line (between rating markers) in step with the reviews."""
+    """Keep the hero's "5.0 from 4 reviews" line (between rating markers) in step with the reviews."""
     if not reviews:
         return text
     avg = sum(r["rating"] for r in reviews) / len(reviews)
     n = len(reviews)
-    line = f"{avg:.1f} from {n} buyer review{'s' if n > 1 else ''}"
+    line = f"{avg:.1f} from {n} review{'s' if n > 1 else ''}"
     return re.sub(r"(<!-- rating:start -->).*?(<!-- rating:end -->)", lambda m: f"{m.group(1)}{line}{m.group(2)}", text, flags=re.S)
 
 
 def update_llms(text, anchor, reviews):
-    text = re.sub(re.escape(anchor) + r"( Rated [0-9.]+/5 from \d+ buyer reviews?\.)?", anchor, text)
+    text = re.sub(re.escape(anchor) + r"( Rated [0-9.]+/5 from \d+ (?:buyer )?reviews?\.)?", anchor, text)
     if reviews:
         avg = sum(r["rating"] for r in reviews) / len(reviews)
         n = len(reviews)
-        text = text.replace(anchor, f"{anchor} Rated {avg:.1f}/5 from {n} buyer review{'s' if n > 1 else ''}.", 1)
+        text = text.replace(anchor, f"{anchor} Rated {avg:.1f}/5 from {n} review{'s' if n > 1 else ''}.", 1)
     return text
 
 

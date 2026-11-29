@@ -128,7 +128,7 @@ def main():
             + (' · Verified buyer' if r.get("verified") else "") + '</figcaption></figure>'
             for r in sorted(reviews, key=lambda r: r["date"], reverse=True))
         out.append('<section class="tm-group" id="template" data-g="template"><h2>Promotion Case Template reviews</h2>'
-                   f'<p class="tm-sub">Rated {avg:.1f} out of 5 by buyers. <a href="/promotion-case-template">See the template →</a></p>'
+                   f'<p class="tm-sub">Rated {avg:.1f} out of 5 by people who’ve used it. <a href="/promotion-case-template">See the template →</a></p>'
                    f'<div class="tm-grid">{rv}</div></section>')
 
     # FAQ: written for the questions people (and AI assistants) ask about a coach before booking.
@@ -139,7 +139,7 @@ def main():
          "She now runs customer experience for 70+ US and UK retail and consumer brands across 13 Middle East markets, and founded Growthcraft, a customer growth consultancy."),
         ("Are these testimonials real?",
          "Yes. Every testimonial is quoted word for word, with any cuts marked …, and LinkedIn recommendations link to Kajol's LinkedIn profile where they were written. "
-         "Template reviews come from buyers and are checked before they're published."),
+         "Template reviews come from people who've used the template and are checked before they're published."),
         ("Where can I find more reviews of Kajol Phadnis?",
          "On Trustpilot (trustpilot.com/review/kajolphadnis.com), on her LinkedIn profile (recommendations), in the comments on her YouTube channel, and on the Promotion Case Template page."),
     ]
