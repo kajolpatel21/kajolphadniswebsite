@@ -146,7 +146,7 @@
   <div class="step active" id="intro">
     <div class="intro">
       <h1>Feeling stuck — but can't <span class="hl">name why?</span></h1>
-      <p>Most people who feel stuck at work aren't lacking talent or effort. They're stuck on one specific thing — and once you can name it, you can fix it. Answer 7 quick questions to find your <strong>stuck type</strong> and what to do about it.</p>
+      <p>Most people who feel stuck at work aren't lacking talent or effort. They're stuck on one specific thing, and once you can name it, you can fix it. Answer 7 quick questions to find your <strong>stuck type</strong> and what to do about it.</p>
       <button class="btn btn-marigold" id="start">Find my stuck type →</button>
       <p class="meta-line">From Kajol, your corporate aunty 👋🏽</p>
     </div>
@@ -162,13 +162,13 @@
       <div class="fixes" id="r-fixes"></div>
       <div class="email-box">
         <h3 id="r-email-h">Get your full action plan</h3>
-        <p>I'll send the deeper playbook for your stuck type — the exact steps, scripts and templates — straight to your inbox.</p>
+        <p>I'll send the deeper playbook for your stuck type: the exact steps, scripts and templates, straight to your inbox.</p>
         <form class="email-form" id="lead" novalidate>
           <input type="email" name="email_address" placeholder="Your email address" aria-label="Email address" required>
           <button class="btn btn-marigold" type="submit">Send my plan</button>
         </form>
         <p class="email-err" id="err" hidden style="margin-top:12px;color:#b3261e;font-weight:600"></p>
-        <div class="email-ok" id="ok">🎉 On its way — check your inbox to confirm.</div>
+        <div class="email-ok" id="ok">🎉 On its way, check your inbox to confirm.</div>
       </div>
       <div class="result-cta" id="r-cta"></div>
       <p class="result-share"><button id="restart">↺ Retake the diagnostic</button></p>
@@ -213,10 +213,10 @@ var QUESTIONS=[
   {q:"When you think about work right now, the strongest feeling is:",o:[
     ["A","\"I do great work, but no one really notices.\""],
     ["B","\"I'm exhausted and can't keep this pace.\""],
-    ["C","\"I'm bored — I've stopped learning.\""],
+    ["C","\"I'm bored. I've stopped learning.\""],
     ["D","\"I'm underpaid for what I bring.\""]]},
   {q:"Your last performance review was mostly:",o:[
-    ["A","Good feedback — but no step up."],
+    ["A","Good feedback, but no step up."],
     ["B","Something you barely had capacity to prepare for."],
     ["C","\"Meets expectations,\" with nothing new to aim at."],
     ["D","Praise, but no real pay conversation."]]},
@@ -248,17 +248,17 @@ var QUESTIONS=[
 ];
 
 var RESULTS={
-  A:{name:"The Invisible High-Performer",desc:"Right, so nothing's wrong with your work — you're stuck because the people who decide can't see it. Being quietly brilliant feels noble; it's also a brilliant way to stay exactly where you are. Good news: this is the fastest stuck type to fix.",
-     fixes:[["Get known for one thing","Pick a single strength you want to be the go-to person for, and repeat it until it sticks."],["Build sponsors, not just mentors","A mentor advises you; a sponsor argues for you when you're not in the room. Name three and start earning their advocacy."],["Make your wins visible without bragging","Share outcomes, not tasks — in updates, reviews and the rooms that matter."]],
+  A:{name:"The Invisible High-Performer",desc:"Right, so nothing's wrong with your work. You're stuck because the people who decide can't see it, and whilst the quality of your work is so important, how people perceive it matters even more when you go for promotion. Good news: this is the fastest stuck type to fix.",
+     fixes:[["Get known for one thing","Pick a single strength you want to be the go-to person for, and keep banging on about it until it sticks."],["Build sponsors, not just mentors","A mentor advises you. A sponsor argues for you when you're not in the room. Name three and start earning their backing."],["Make your wins visible without bragging","Share outcomes, not tasks, in updates, reviews and the rooms that matter. And please, please don't downplay your work."]],
      cta:[["Read your full playbook","/stuck-invisible-high-performer","btn-marigold"],["Take the Promotion Blocker Diagnostic","/promotion-blocker-diagnostic","btn-ghost"],["See coaching","/career-coaching","btn-ghost"]]},
-  B:{name:"The Burnt-Out Hustler",desc:"You've confused being busy with getting somewhere — don't mistake movement for progress. You're flat out, holding it all together, and the stuff that would actually move your career never gets touched. The fix isn't doing more. It's doing less, better.",
-     fixes:[["Protect deep-work blocks","Two hours of focused work beats a day of reactive work. Defend it on your calendar."],["Cut the low-value busywork","Ruthlessly drop or delegate the tasks that feel urgent but change nothing."],["Set boundaries that hold","Decide what you don't do — and make it visible so others plan around it."]],
+  B:{name:"The Burnt-Out Hustler",desc:"You've confused being busy with getting somewhere. You're flat out, holding it all together, and the stuff that would actually move your career never gets touched. The fix isn't doing more, it's doing less, better.",
+     fixes:[["Protect deep-work blocks","Two hours of focused work beats a day of reactive work. Defend it on your calendar."],["Cut the low-value busywork","Drop or delegate the tasks that feel urgent but change nothing."],["Set boundaries that hold","Decide what you don't do, and make it visible so others plan around it."]],
      cta:[["Read your full playbook","/stuck-burnt-out-hustler","btn-marigold"],["Grab the Career & Corporate Toolkit","/toolkit","btn-ghost"],["See coaching","/career-coaching","btn-ghost"]]},
-  C:{name:"The Restless Plateauer",desc:"You've outgrown the role — competent, comfortable and quietly bored. Plateaus don't fix themselves; you have to engineer the next stretch. Nobody's going to hand you the next thing, so let's go and build it.",
-     fixes:[["Define what growth means to you","Name the specific skill, scope or title you're actually reaching for."],["Engineer a stretch","Volunteer for the project that scares you slightly — that's where growth lives."],["Pressure-test a move","If the ceiling is real, map what a step up or across would take."]],
+  C:{name:"The Restless Plateauer",desc:"You've outgrown the role. You're competent, comfortable and, if I'm honest, a bit bored. Plateaus don't fix themselves and nobody's going to hand you the next thing, so let's go and build it.",
+     fixes:[["Define what growth means to you","Name the specific skill, scope or title you're actually reaching for."],["Engineer a stretch","Volunteer for the project that scares you slightly, because that's where growth lives."],["Pressure-test a move","If the ceiling is real, map what a step up or across would take."]],
      cta:[["Read your full playbook","/stuck-restless-plateauer","btn-marigold"],["Explore career coaching","/career-coaching","btn-ghost"],["Women in corporate","/women-in-corporate","btn-ghost"]]},
-  D:{name:"The Underleveraged Earner",desc:"Your impact has raced ahead of your pay. You're delivering real value; your comp and your leverage just haven't caught up. That's fixable — with evidence and a plan, not hope. And remember: saving is defence, earning is offence.",
-     fixes:[["Run the pay conversation on evidence","Bring the market data and your impact, not an apology. Ask the person who decides."],["Build income-generating leverage","Turn your skills into assets — a side income, equity, or a higher-leverage role."],["Know your number","Decide what you're worth and what you'll do if the answer is no."]],
+  D:{name:"The Underleveraged Earner",desc:"Your impact has raced ahead of your pay. You're delivering real value, but your pay and your leverage haven't caught up. That's fixable, with evidence and a plan rather than hope. You can only save so much, but there's no ceiling on what you can earn.",
+     fixes:[["Run the pay conversation on evidence","Bring the market data and your impact, not an apology. Ask the person who decides."],["Build income-generating leverage","Turn your skills into assets: a side income, equity, or a higher-leverage role."],["Know your number","Decide what you're worth and what you'll do if the answer is no."]],
      cta:[["Read your full playbook","/stuck-underleveraged-earner","btn-marigold"],["Grab the Career & Corporate Toolkit","/toolkit","btn-ghost"],["See coaching","/career-coaching","btn-ghost"]]}
 };
 
@@ -337,7 +337,7 @@ document.getElementById('lead').addEventListener('submit',function(e){
   function succeed(){
     var slug=PLAYBOOKS[window.__result]||'';
     var ok=document.getElementById('ok');
-    ok.innerHTML = slug ? ('🎉 Your plan is ready — <a href="'+slug+'" style="color:#fff;text-decoration:underline;font-weight:800">read your '+window.__result+' playbook →</a><br><span style="font-weight:400;font-size:.88em;opacity:.92">Check your inbox to confirm your subscription for the follow-ups.</span>') : '🎉 On its way — check your inbox to confirm.';
+    ok.innerHTML = slug ? ('🎉 Your plan is ready: <a href="'+slug+'" style="color:#fff;text-decoration:underline;font-weight:800">read your '+window.__result+' playbook →</a><br><span style="font-weight:400;font-size:.88em;opacity:.92">Check your inbox to confirm your subscription for the follow-ups.</span>') : '🎉 On its way, check your inbox to confirm.';
     ok.style.display='block';
     form.style.display='none';
     gtag('event','sign_up',{method:'quiz_stuck_type',quiz_result:window.__result||''});
@@ -357,7 +357,7 @@ document.getElementById('lead').addEventListener('submit',function(e){
       }
       succeed();
     })
-    .catch(function(err){ fail((err&&err.message?err.message:'Something went wrong')+' — please try again, or email hello@kajolphadnis.com.'); });
+    .catch(function(err){ fail((err&&err.message?err.message:'Something went wrong')+'. Please try again, or email hello@kajolphadnis.com.'); });
 });
 document.getElementById('restart').addEventListener('click',function(){ idx=0; answers=[]; document.querySelectorAll('.q-opt.chosen').forEach(function(o){o.classList.remove('chosen');}); document.getElementById('ok').style.display='none'; document.getElementById('lead').style.display='flex'; show('intro'); progress(0); });
 </script>
